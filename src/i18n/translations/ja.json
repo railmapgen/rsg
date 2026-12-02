@@ -10,20 +10,20 @@
         "delete_selected": "選択要素を削除"
     },
     "main_area": {
-        "preview": "標識プレビュー",
+        "preview": "標識事前確認",
         "new_block": "新しい要素を追加",
         "delete_all": "すべて削除",
         "confirm_delete_all": "すべての要素を削除しますか？",
-        "export_as_png": "PNGとしてダウンロード",
+        "export_as_png": "PNG として書き出し",
         "background_color": "背景色",
-        "export_as_json": "JSONとしてダウンロード",
+        "export_as_json": "JSON として書き出し",
         "import_json": "JSONを読み込み",
-        "export_as_svg": "SVGとしてダウンロード",
+        "export_as_svg": "SVG として書き出し",
         "release_to_delete": "離すと削除",
-        "drag_here_to_delete": "ここにドラッグして削除"
+        "drag_here_to_delete": "ここに引き移動して削除"
     },
     "blocks": {
-        "no_block_selected": "要素が選択されていません。プレビューでクリックして選択してください :) ",
+        "no_block_selected": "要素が選択されていません。事前確認画面を押下して選択してください :) ",
         "block": "要素",
         "cutline": "分割線（右）",
         "styles": {
@@ -32,15 +32,15 @@
             "arrow_elements": "矢印要素",
             "line_elements": "路線要素",
             "text_elements": "文字要素",
-            "exit_logo": "出口ロゴ",
+            "exit_logo": "出口図標",
             "line_text": "文字路線",
             "arrow": "矢印",
             "split": "区切り点",
-            "toilet": "トイレ",
+            "toilet": "化粧室",
             "blank": "空白",
             "line_space": "数字路線",
-            "terminal_text": "終点テキスト",
-            "exit_text": "出口テキスト",
+            "terminal_text": "終着文字",
+            "exit_text": "出口文字",
             "text": "文字",
             "change_style": "変更",
             "select_style": "様式を選択",
@@ -53,12 +53,12 @@
                 "beijing_subway_new": "北京地下鉄新版",
                 "beijing_subway_old": "北京地下鉄旧版"
             },
-            "special": "独特な属性",
+            "special": "独自属性",
             "specials": {
                 "line_number": "路線番号",
                 "line_color": "路線色",
-                "terminal_zh": "終点駅（中国語）",
-                "terminal_en": "終点駅（英語）",
+                "terminal_zh": "終着駅（中国語）",
+                "terminal_en": "終着駅（英語）",
                 "text_align": "文字揃え",
                 "block_align": "全体の配置",
                 "manual_width": "手動幅",
@@ -84,8 +84,8 @@
                 "terminal_station": "終着駅",
                 "line_text_zh": "中国語路線名",
                 "line_text_en": "英語路線名",
-                "zh": "中国語テキスト",
-                "en": "英語テキスト"
+                "zh": "中国語文字",
+                "en": "英語文字"
             }
         }
     },
@@ -97,12 +97,12 @@
     },
     "styleToText": {
         "Exit": "出口",
-        "toilet": "トイレ",
+        "toilet": "化粧室",
         "blank1": "空白",
         "Line": "路線",
         "Line-space": "数字路線",
         "Line-text": "文字路線",
-        "ExitText": "出口テキスト",
+        "ExitText": "出口文字",
         "To": "行き先",
         "Arrow": "矢印",
         "Split": "区切り点",

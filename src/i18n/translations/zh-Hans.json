@@ -14,7 +14,7 @@
         "new_block": "添加新元素",
         "delete_all": "删除全部",
         "confirm_delete_all": "确认删除全部元素吗？",
-        "export_as_png": "下载png",
+        "export_as_png": "导出 PNG",
         "background_color": "背景色",
         "export_as_json": "导出 JSON",
         "export_as_svg": "导出 SVG",
@@ -25,7 +25,7 @@
     "blocks": {
         "no_block_selected": "没有选中元素，请在预览区点击选中 :) ",
         "block": "元素",
-        "cutline": "分割线(右)",
+        "cutline": "分割线（右）",
         "styles": {
             "style": "样式",
             "basic_elements": "基础元素",
