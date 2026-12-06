@@ -1,7 +1,6 @@
 {
     "head_bar": {
         "project_name": "地鐵導視產生器",
-        "go_back": "返回",
         "tutorial": "教學",
         "scroll_left": "向左移動",
         "scroll_right": "向右移動",
@@ -10,7 +9,6 @@
         "delete_selected": "刪除選中元素"
     },
     "main_area": {
-        "preview": "標誌預覽",
         "new_block": "新增元素",
         "delete_all": "刪除全部",
         "confirm_delete_all": "確認刪除全部元素嗎？",
@@ -18,13 +16,11 @@
         "background_color": "背景色",
         "export_as_json": "匯出 JSON",
         "export_as_svg": "匯出 SVG",
-        "import_json": "匯入 JSON",
         "release_to_delete": "放開以刪除",
         "drag_here_to_delete": "拖曳到此處刪除"
     },
     "blocks": {
         "no_block_selected": "沒有選中元素，請在預覽區點擊選中 :) ",
-        "block": "元素",
         "cutline": "分割線（右）",
         "styles": {
             "style": "樣式",
@@ -67,8 +63,6 @@
                 "align_left": "靠左對齊",
                 "exit_letter": "出口編號",
                 "exit_lower": "出口下角標",
-                "exit_zh": "出口中文",
-                "exit_en": "出口英文",
                 "arrow_direction": "箭頭方向",
                 "arrow_up_right": "右上",
                 "arrow_right": "右側",
@@ -94,27 +88,6 @@
         "no": "否",
         "auto": "自動",
         "cancel": "取消"
-    },
-    "styleToText": {
-        "Exit": "出口",
-        "toilet": "洗手間",
-        "blank1": "空白",
-        "Line": "路綫",
-        "Line-space": "數字路綫",
-        "Line-text": "文字路綫",
-        "ExitText": "出口文字",
-        "To": "開往",
-        "Arrow": "箭頭",
-        "Split": "分隔點",
-        "Text": "文字",
-        "↗": "↗",
-        "↘": "↘",
-        "↑": "↑",
-        "↓": "↓",
-        "←": "←",
-        "→": "→",
-        "↙": "↙",
-        "↖": "↖"
     },
     "copy": "部分素材來自https://centralgo.site/vitool/"
 }

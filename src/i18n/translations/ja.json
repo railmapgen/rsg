@@ -1,7 +1,6 @@
 {
     "head_bar": {
         "project_name": "地下鉄案内表示生成器",
-        "go_back": "戻る",
         "tutorial": "操作手引き",
         "scroll_left": "左へ移動",
         "scroll_right": "右へ移動",
@@ -10,21 +9,18 @@
         "delete_selected": "選択要素を削除"
     },
     "main_area": {
-        "preview": "標識事前確認",
         "new_block": "新しい要素を追加",
         "delete_all": "すべて削除",
         "confirm_delete_all": "すべての要素を削除しますか？",
         "export_as_png": "PNG として書き出し",
         "background_color": "背景色",
         "export_as_json": "JSON として書き出し",
-        "import_json": "JSONを読み込み",
         "export_as_svg": "SVG として書き出し",
         "release_to_delete": "離すと削除",
         "drag_here_to_delete": "ここに引き移動して削除"
     },
     "blocks": {
         "no_block_selected": "要素が選択されていません。事前確認画面を押下して選択してください :) ",
-        "block": "要素",
         "cutline": "分割線（右）",
         "styles": {
             "style": "様式",
@@ -67,8 +63,6 @@
                 "align_left": "左揃え",
                 "exit_letter": "出口番号",
                 "exit_lower": "出口の下付き文字",
-                "exit_zh": "出口（中国語）",
-                "exit_en": "出口（英語）",
                 "arrow_direction": "矢印の方向",
                 "arrow_up_right": "右上",
                 "arrow_right": "右",
@@ -94,27 +88,6 @@
         "no": "いいえ",
         "auto": "自動",
         "cancel": "取消"
-    },
-    "styleToText": {
-        "Exit": "出口",
-        "toilet": "化粧室",
-        "blank1": "空白",
-        "Line": "路線",
-        "Line-space": "数字路線",
-        "Line-text": "文字路線",
-        "ExitText": "出口文字",
-        "To": "行き先",
-        "Arrow": "矢印",
-        "Split": "区切り点",
-        "Text": "文字",
-        "↗": "↗",
-        "↘": "↘",
-        "↑": "↑",
-        "↓": "↓",
-        "←": "←",
-        "→": "→",
-        "↙": "↙",
-        "↖": "↖"
     },
     "copy": "一部の素材はhttps://centralgo.site/vitool/より提供されています。"
 }
