@@ -410,18 +410,10 @@ const MetroSignGenerator: React.FC = () => {
         );
     };
 
-    const downloadJSON = () => {
+    const downloadJSON = async () => {
         try {
             const payload = serializeMetroSignData(blocks, backgroundColor, getThemeFromGlobals());
-            const blob = new Blob([JSON.stringify(payload, null, 4)], { type: 'application/json' });
-            const url = URL.createObjectURL(blob);
-            const a = document.createElement('a');
-            a.href = url;
-            a.download = 'blocks-data.json';
-            document.body.appendChild(a);
-            a.click();
-            document.body.removeChild(a);
-            URL.revokeObjectURL(url);
+            await rmgRuntime.downloadAs('blocks-data.json', 'application/json', JSON.stringify(payload, null, 4));
         } catch (error) {
             console.error('Error：', error);
             alert(`Error：${(error as Error).message}`);
@@ -457,7 +449,7 @@ const MetroSignGenerator: React.FC = () => {
         const images = clonedSvg.querySelectorAll('image');
         let imagesToLoad = images.length;
         if (imagesToLoad === 0) {
-            downloadCanvas(canvas);
+            await downloadCanvas(canvas);
             return;
         }
 
@@ -500,15 +492,14 @@ const MetroSignGenerator: React.FC = () => {
 
             imagesToLoad--;
             if (imagesToLoad === 0) {
-                downloadCanvas(canvas);
+                await downloadCanvas(canvas);
             }
         }
 
-        function downloadCanvas(targetCanvas: HTMLCanvasElement) {
-            const link = document.createElement('a');
-            link.download = 'metro-sign.png';
-            link.href = targetCanvas.toDataURL('image/png');
-            link.click();
+        async function downloadCanvas(targetCanvas: HTMLCanvasElement) {
+            const blob = await new Promise<Blob | null>(resolve => targetCanvas.toBlob(resolve, 'image/png'));
+            if (!blob) return;
+            await rmgRuntime.downloadBlobAs('metro-sign.png', blob);
         }
     };
 
@@ -607,15 +598,7 @@ const MetroSignGenerator: React.FC = () => {
 
             const svgString = `<?xml version="1.0" encoding="UTF-8"?>
 ${new XMLSerializer().serializeToString(clonedSvg)}`;
-            const blob = new Blob([svgString], { type: 'image/svg+xml;charset=utf-8' });
-            const downloadLink = document.createElement('a');
-            const url = URL.createObjectURL(blob);
-            downloadLink.href = url;
-            downloadLink.download = 'subway-sign.svg';
-            document.body.appendChild(downloadLink);
-            downloadLink.click();
-            document.body.removeChild(downloadLink);
-            URL.revokeObjectURL(url);
+            await rmgRuntime.downloadAs('subway-sign.svg', 'image/svg+xml;charset=utf-8', svgString);
         } catch (error) {
             console.error('ERROR：', error);
             alert(`ERROR:${(error as Error).message}`);
