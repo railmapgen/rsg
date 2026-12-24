@@ -1,0 +1,93 @@
+{
+    "head_bar": {
+        "project_name": "Générateur de signalétique ferroviaire",
+        "tutorial": "Tutoriel",
+        "scroll_left": "Déplacer vers la gauche",
+        "scroll_right": "Déplacer vers la droite",
+        "export_menu": "Exporter",
+        "import_menu": "Importer",
+        "delete_selected": "Supprimer l'élément sélectionné"
+    },
+    "main_area": {
+        "new_block": "Ajouter un nouvel élément",
+        "delete_all": "Tout supprimer",
+        "confirm_delete_all": "Supprimer tous les éléments ?",
+        "export_as_png": "Exporter en PNG",
+        "background_color": "Couleur d'arrière-plan",
+        "export_as_json": "Exporter en JSON",
+        "export_as_svg": "Exporter en SVG",
+        "release_to_delete": "Relâcher pour supprimer",
+        "drag_here_to_delete": "Faire glisser ici pour supprimer"
+    },
+    "blocks": {
+        "no_block_selected": "Aucun élément sélectionné. Cliquez sur un élément dans l'aperçu :)",
+        "cutline": "Ligne de séparation (droite)",
+        "styles": {
+            "style": "Style",
+            "basic_elements": "Éléments de base",
+            "arrow_elements": "Éléments de flèche",
+            "line_elements": "Éléments de ligne",
+            "text_elements": "Éléments de texte",
+            "exit_logo": "Icône de sortie",
+            "line_text": "Ligne textuelle",
+            "arrow": "Flèche",
+            "split": "Séparateur",
+            "toilet": "Toilettes",
+            "blank": "Vide",
+            "line_space": "Ligne numérotée",
+            "terminal_text": "Texte de terminus",
+            "exit_text": "Texte de sortie",
+            "text": "Texte",
+            "change_style": "Changer",
+            "select_style": "Sélectionner un style",
+            "select_new_style": "Sélectionner le style du nouvel élément",
+            "search_placeholder": "Rechercher des styles",
+            "system_filter": "Système de style",
+            "current_style": "Actuel",
+            "no_style_results": "Aucun style correspondant",
+            "systems": {
+                "beijing_subway_new": "Métro de Pékin (nouveau)",
+                "beijing_subway_old": "Métro de Pékin (ancien)"
+            },
+            "special": "Attributs spécifiques",
+            "specials": {
+                "line_number": "Numéro de ligne",
+                "line_color": "Couleur de ligne",
+                "terminal_zh": "Terminus (chinois)",
+                "terminal_en": "Terminus (anglais)",
+                "text_align": "Alignement du texte",
+                "block_align": "Alignement du bloc",
+                "manual_width": "Largeur manuelle",
+                "align_right": "Aligner à droite",
+                "align_center": "Centrer",
+                "align_left": "Aligner à gauche",
+                "exit_letter": "Numéro de sortie",
+                "exit_lower": "Indice de sortie",
+                "arrow_direction": "Direction de la flèche",
+                "arrow_up_right": "Haut droite",
+                "arrow_right": "Droite",
+                "arrow_down_right": "Bas droite",
+                "arrow_down": "Bas",
+                "arrow_down_left": "Bas gauche",
+                "arrow_left": "Gauche",
+                "arrow_up_left": "Haut gauche",
+                "arrow_up": "Haut",
+                "line_type": "Type de ligne",
+                "normal_line": "Ligne normale",
+                "loop_line": "Ligne circulaire",
+                "terminal_station": "Terminus",
+                "line_text_zh": "Nom de ligne en chinois",
+                "line_text_en": "Nom de ligne en anglais",
+                "zh": "Texte (chinois)",
+                "en": "Texte (anglais)"
+            }
+        }
+    },
+    "useful": {
+        "yes": "Oui",
+        "no": "Non",
+        "auto": "Auto",
+        "cancel": "Annuler"
+    },
+    "copy": "Certains éléments proviennent de https://centralgo.site/vitool/."
+}

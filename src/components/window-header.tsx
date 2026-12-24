@@ -3,7 +3,7 @@ import { IconButton } from '@chakra-ui/react';
 import { useEffect, useState } from 'react';
 import { RMEnvBadge, RMWindowHeader } from '@railmapgen/mantine-components';
 import rmgRuntime from '@railmapgen/rmg-runtime';
-import { LANGUAGE_NAMES, LanguageCode } from '@railmapgen/rmg-translate';
+import { LANGUAGE_NAMES, LanguageCode, OPTIONAL_LANGUAGES, SUPPORTED_LANGUAGES } from '@railmapgen/rmg-translate';
 import { useTranslation } from 'react-i18next';
 import {
     MdAdd,
@@ -170,7 +170,8 @@ export default function WindowHeader() {
                         </IconButton>
                     </Menu.Target>
                     <Menu.Dropdown>
-                        {(['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko'] as LanguageCode[]).map(lang => (
+                        {/* Derive the standalone switcher list from rmg-translate constants so new toolkit languages stay in sync without hardcoding. */}
+                        {[...SUPPORTED_LANGUAGES, ...OPTIONAL_LANGUAGES].map(lang => (
                             <Menu.Item key={lang} onClick={() => handleChangeLanguage(lang)}>
                                 {LANGUAGE_NAMES[lang][lang]}
                             </Menu.Item>

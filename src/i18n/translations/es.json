@@ -1,0 +1,93 @@
+{
+    "head_bar": {
+        "project_name": "Generador de señalética ferroviaria",
+        "tutorial": "Tutorial",
+        "scroll_left": "Mover a la izquierda",
+        "scroll_right": "Mover a la derecha",
+        "export_menu": "Exportar",
+        "import_menu": "Importar",
+        "delete_selected": "Eliminar elemento seleccionado"
+    },
+    "main_area": {
+        "new_block": "Añadir nuevo elemento",
+        "delete_all": "Eliminar todo",
+        "confirm_delete_all": "¿Eliminar todos los elementos?",
+        "export_as_png": "Exportar como PNG",
+        "background_color": "Color de fondo",
+        "export_as_json": "Exportar como JSON",
+        "export_as_svg": "Exportar como SVG",
+        "release_to_delete": "Suelta para eliminar",
+        "drag_here_to_delete": "Arrastra aquí para eliminar"
+    },
+    "blocks": {
+        "no_block_selected": "Ningún elemento seleccionado. Haz clic en un elemento en la vista previa :)",
+        "cutline": "Línea divisoria (derecha)",
+        "styles": {
+            "style": "Estilo",
+            "basic_elements": "Elementos básicos",
+            "arrow_elements": "Elementos de flecha",
+            "line_elements": "Elementos de línea",
+            "text_elements": "Elementos de texto",
+            "exit_logo": "Icono de salida",
+            "line_text": "Línea de texto",
+            "arrow": "Flecha",
+            "split": "Separador",
+            "toilet": "Aseos",
+            "blank": "Espacio en blanco",
+            "line_space": "Línea numerada",
+            "terminal_text": "Texto de terminal",
+            "exit_text": "Texto de salida",
+            "text": "Texto",
+            "change_style": "Cambiar",
+            "select_style": "Seleccionar estilo",
+            "select_new_style": "Seleccionar estilo del nuevo elemento",
+            "search_placeholder": "Buscar estilos",
+            "system_filter": "Sistema de estilo",
+            "current_style": "Actual",
+            "no_style_results": "No hay estilos coincidentes",
+            "systems": {
+                "beijing_subway_new": "Metro de Pekín (nuevo)",
+                "beijing_subway_old": "Metro de Pekín (antiguo)"
+            },
+            "special": "Atributos específicos",
+            "specials": {
+                "line_number": "Número de línea",
+                "line_color": "Color de línea",
+                "terminal_zh": "Estación terminal (chino)",
+                "terminal_en": "Estación terminal (inglés)",
+                "text_align": "Alineación de texto",
+                "block_align": "Alineación del bloque",
+                "manual_width": "Ancho manual",
+                "align_right": "Alinear a la derecha",
+                "align_center": "Centrar",
+                "align_left": "Alinear a la izquierda",
+                "exit_letter": "Número de salida",
+                "exit_lower": "Subíndice de salida",
+                "arrow_direction": "Dirección de la flecha",
+                "arrow_up_right": "Arriba a la derecha",
+                "arrow_right": "Derecha",
+                "arrow_down_right": "Abajo a la derecha",
+                "arrow_down": "Abajo",
+                "arrow_down_left": "Abajo a la izquierda",
+                "arrow_left": "Izquierda",
+                "arrow_up_left": "Arriba a la izquierda",
+                "arrow_up": "Arriba",
+                "line_type": "Tipo de línea",
+                "normal_line": "Línea normal",
+                "loop_line": "Línea circular",
+                "terminal_station": "Estación terminal",
+                "line_text_zh": "Nombre de línea en chino",
+                "line_text_en": "Nombre de línea en inglés",
+                "zh": "Texto (chino)",
+                "en": "Texto (inglés)"
+            }
+        }
+    },
+    "useful": {
+        "yes": "Sí",
+        "no": "No",
+        "auto": "Automático",
+        "cancel": "Cancelar"
+    },
+    "copy": "Algunos materiales proceden de https://centralgo.site/vitool/."
+}

@@ -2,8 +2,11 @@ import React, { Fragment, useMemo } from 'react';
 import { Modal } from '@mantine/core';
 import { useTranslation } from 'react-i18next';
 import tutorialEn from '../docs/tutorial/en.md?raw';
+import tutorialEs from '../docs/tutorial/es.md?raw';
+import tutorialFr from '../docs/tutorial/fr.md?raw';
 import tutorialJa from '../docs/tutorial/ja.md?raw';
 import tutorialKo from '../docs/tutorial/ko.md?raw';
+import tutorialRu from '../docs/tutorial/ru.md?raw';
 import tutorialZhHans from '../docs/tutorial/zh-Hans.md?raw';
 import tutorialZhHant from '../docs/tutorial/zh-Hant.md?raw';
 
@@ -14,8 +17,11 @@ type Props = {
 
 const tutorialMap: Record<string, string> = {
     en: tutorialEn,
+    es: tutorialEs,
+    fr: tutorialFr,
     ja: tutorialJa,
     ko: tutorialKo,
+    ru: tutorialRu,
     'zh-Hans': tutorialZhHans,
     'zh-Hant': tutorialZhHant,
 };

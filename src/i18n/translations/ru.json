@@ -1,0 +1,93 @@
+{
+    "head_bar": {
+        "project_name": "Генератор транспортной навигации",
+        "tutorial": "Руководство",
+        "scroll_left": "Переместить влево",
+        "scroll_right": "Переместить вправо",
+        "export_menu": "Экспорт",
+        "import_menu": "Импорт",
+        "delete_selected": "Удалить выбранный элемент"
+    },
+    "main_area": {
+        "new_block": "Добавить новый элемент",
+        "delete_all": "Удалить всё",
+        "confirm_delete_all": "Удалить все элементы?",
+        "export_as_png": "Экспортировать в PNG",
+        "background_color": "Цвет фона",
+        "export_as_json": "Экспортировать в JSON",
+        "export_as_svg": "Экспортировать в SVG",
+        "release_to_delete": "Отпустите, чтобы удалить",
+        "drag_here_to_delete": "Перетащите сюда для удаления"
+    },
+    "blocks": {
+        "no_block_selected": "Элемент не выбран. Нажмите на элемент в области предпросмотра :)",
+        "cutline": "Разделительная линия (справа)",
+        "styles": {
+            "style": "Стиль",
+            "basic_elements": "Базовые элементы",
+            "arrow_elements": "Элементы со стрелками",
+            "line_elements": "Элементы линий",
+            "text_elements": "Текстовые элементы",
+            "exit_logo": "Значок выхода",
+            "line_text": "Текстовая линия",
+            "arrow": "Стрелка",
+            "split": "Разделитель",
+            "toilet": "Туалет",
+            "blank": "Пустой блок",
+            "line_space": "Нумерованная линия",
+            "terminal_text": "Текст конечной",
+            "exit_text": "Текст выхода",
+            "text": "Текст",
+            "change_style": "Изменить",
+            "select_style": "Выбрать стиль",
+            "select_new_style": "Выбрать стиль нового элемента",
+            "search_placeholder": "Поиск стилей",
+            "system_filter": "Система стилей",
+            "current_style": "Текущий",
+            "no_style_results": "Подходящих стилей не найдено",
+            "systems": {
+                "beijing_subway_new": "Пекинский метрополитен (новый)",
+                "beijing_subway_old": "Пекинский метрополитен (старый)"
+            },
+            "special": "Уникальные атрибуты",
+            "specials": {
+                "line_number": "Номер линии",
+                "line_color": "Цвет линии",
+                "terminal_zh": "Конечная станция (китайский)",
+                "terminal_en": "Конечная станция (английский)",
+                "text_align": "Выравнивание текста",
+                "block_align": "Выравнивание блока",
+                "manual_width": "Ширина вручную",
+                "align_right": "По правому краю",
+                "align_center": "По центру",
+                "align_left": "По левому краю",
+                "exit_letter": "Номер выхода",
+                "exit_lower": "Нижний индекс выхода",
+                "arrow_direction": "Направление стрелки",
+                "arrow_up_right": "Вверх и вправо",
+                "arrow_right": "Вправо",
+                "arrow_down_right": "Вниз и вправо",
+                "arrow_down": "Вниз",
+                "arrow_down_left": "Вниз и влево",
+                "arrow_left": "Влево",
+                "arrow_up_left": "Вверх и влево",
+                "arrow_up": "Вверх",
+                "line_type": "Тип линии",
+                "normal_line": "Обычная линия",
+                "loop_line": "Кольцевая линия",
+                "terminal_station": "Конечная станция",
+                "line_text_zh": "Название линии на китайском",
+                "line_text_en": "Название линии на английском",
+                "zh": "Текст (китайский)",
+                "en": "Текст (английский)"
+            }
+        }
+    },
+    "useful": {
+        "yes": "Да",
+        "no": "Нет",
+        "auto": "Авто",
+        "cancel": "Отмена"
+    },
+    "copy": "Часть материалов взята с https://centralgo.site/vitool/."
+}
